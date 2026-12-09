@@ -1,0 +1,22 @@
+[project]
+name = "mesh2stitch"
+version = "0.1.0"
+description = "Turn photos of 3D objects into amigurumi crochet patterns"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "trimesh>=5.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
